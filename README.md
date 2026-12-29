@@ -120,7 +120,29 @@ Las medidas anteriores corresponden a recomendaciones de seguridad y no a correc
 
 ## Evidencias del laboratorio
 
-Las evidencias técnicas se incorporarán a este repositorio después de revisar y proteger cualquier información sensible presente en las capturas originales.
+### 1. Direccionamiento IP
+![Direccionamiento IP](evidencias/01-direccionamiento.png)
+
+### 2. Verificación de conectividad HTTP
+![Conectividad HTTP](evidencias/02-conectividad-http.png)
+
+### 3. Reconocimiento de servicios con Nmap
+![Escaneo Nmap](evidencias/03-nmap.png)
+
+### 4. Identificación de tecnologías con WhatWeb
+![WhatWeb](evidencias/04-whatweb.png)
+
+### 5. Evaluación de seguridad con Nikto
+![Nikto parte 1](evidencias/05-nikto-parte-1.png)
+
+### 6. Resultados del análisis de Nikto
+![Nikto parte 2](evidencias/06-nikto-parte-2.png)
+
+### 7. Almacenamiento de reportes técnicos
+![Reportes técnicos](evidencias/07-reportes.png)
+
+### 8. Análisis de métodos HTTP y CORS
+![Métodos HTTP](evidencias/08-metodos-http.png)
 
 ## Conclusión
 
